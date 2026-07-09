@@ -1,9 +1,10 @@
 import React from 'react'
+import TopBanner from './components/TopBanner'
 
 function App() {
   return (
     <div>
-      <h1 className='text-center'>Omar Faruk</h1>
+      <TopBanner/>
     </div>
   )
 }
