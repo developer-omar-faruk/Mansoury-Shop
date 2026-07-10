@@ -40,7 +40,7 @@ function HomeHero() {
           style={{
             backgroundImage: `url(${heroData[index].img})`,
           }}
-          className="relative flex h-[45vh] w-full items-center justify-center bg-cover bg-center bg-no-repeat lg:h-[80vh]"
+          className="relative flex h-[50vh] w-full items-center justify-center bg-cover bg-center bg-no-repeat lg:h-[80vh]"
         >
           {/* Dark Overlay */}
           <div className="absolute inset-0 bg-black/45" />
@@ -77,11 +77,11 @@ function HomeHero() {
               transition={{ delay: 0.65, duration: 0.6 }}
               className="mt-8 flex justify-center gap-4"
             >
-              <button className="rounded-full bg-white px-8 py-3 font-semibold text-black transition hover:scale-105">
+              <button className="rounded-full bg-white px-4 py-1 md:px-8 md:py-3 font-semibold text-black transition hover:scale-105">
                 Shop Now
               </button>
 
-              <button className="rounded-full border border-white px-8 py-3 font-semibold text-white transition hover:bg-white hover:text-black">
+              <button className="rounded-full border border-white px-4 py-1 md:px-8 md:py-3 font-semibold text-white transition hover:bg-white hover:text-black">
                 Explore
               </button>
             </motion.div>
