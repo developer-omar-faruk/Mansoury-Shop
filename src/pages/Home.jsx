@@ -1,9 +1,10 @@
 import React from 'react'
+import HomeHero from '../components/HomeHero'
 
 function Home() {
   return (
     <div>
-      <h1>Home</h1>
+      <HomeHero/>
     </div>
   )
 }
